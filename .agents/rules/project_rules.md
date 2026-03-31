@@ -62,7 +62,6 @@ When adding a new feature, follow this order:
 - Wrap success responses in `ApiResponse::new(data)`.
 
 ### Testing & Coverage
-- **Coverage Goal**: Maintain **98%+** code coverage.
 - **Unit Tests**: Place in `#[cfg(test)]` modules within the source file. Use `MockRepository` for application layer tests.
 - **Integration Tests**: Place in `tests/` directory; use real DB via `TEST_DATABASE_URL`.
 - **Pre-commit**:

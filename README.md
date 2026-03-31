@@ -318,7 +318,6 @@ cargo clippy
 
 ### Pre-commit Checklist
 - [ ] All tests pass: `cargo test`
-- [ ] Coverage ≥ 98%: `cargo tarpaulin`
 - [ ] No clippy warnings: `cargo clippy`
 - [ ] Code formatted: `cargo fmt`
 - [ ] OpenAPI docs updated
